@@ -1,0 +1,111 @@
+body{
+  background: linear-gradient(135deg,#fdfb);
+  font-family:'Geogia', serif ;
+  color: #4a4a4a;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  
+}
+.card{
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgda(216, 167, 177, 0.3);
+}
+h2{
+  color: #b76e79;
+  font-size:28px ;
+  letter-spacing:1px ;
+  margin-bottom: 20px;
+}
+p{
+  line-height: 1.7;
+  font-size:16px ;
+  margin:18px 0 ;
+  padding: 0 10px;
+}
+video{
+  width:100%;
+  max-width:320px ;
+  border-radius: 15px;
+  margin:20px auto ;
+  display: block;
+  box-shadow:0 4px 10px rgba(0, 0, 0, 0.15) ;
+}
+//video{
+//-moz-animation: ;width: 400px;
+// max-width: 100px;
+//display: block;
+// margin: 20px auto;
+//border-radius: 15px;
+// box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+//}
+img {
+width: 400px;
+ height: 320px;
+  object-fit: cover;
+ display: block;
+  margin: 20px auto;
+ border-radius: 15px;
+ border: 2px solid #d4af37; /* Gold photo frame */
+ box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+}
+.gallery{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  
+}
+.gallery img{
+ width:140px;
+  height: 140px;
+ object-fit: cover;
+  border-radius: 12px;
+  margin: 0;}
+
+
+ 
+  button {
+  background: linear-gradient(45deg, #d4af37, #f3e5ab);
+  color: #0d0d0d;
+  font-weight: bold;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 25px;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    
+  }
+  
+  video {
+  width: 280px;
+  height: auto;
+  border-radius: 15px;
+  display: block;
+  margin: 20px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+button {
+  background-color: #b76e79;
+  color: #1a1a1a;
+  font-family: 'Georgia', serif;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 15px;
+  box-shadow: 0 4px 12px rgba(183, 110, 121, 0.35);
+}
+
+
+
+
+
+
